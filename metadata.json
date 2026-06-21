@@ -1,0 +1,6 @@
+{
+  "name": "AI Job Portal",
+  "description": "A feature-rich and modern job portal for AI, Machine Learning, and tech carrier roles integrated with RSS and Google Sheets with smart AI features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
